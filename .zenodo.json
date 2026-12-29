@@ -1,0 +1,67 @@
+{
+  "title": "UK Roofing Part L (England vs Wales), BS 5534 & 2026 North West Cost Benchmarks Dataset",
+  "upload_type": "dataset",
+  "description": "Open MIT-licensed technical reference, machine-readable JSON datasets, and zero-dependency CLI estimator documenting UK Building Regulations Approved Document L thermal renovation triggers and U-values (England 0.16/0.15 W/m2K vs devolved Wales 0.16/0.13 W/m2K), BS 5534:2014+A2:2018 mechanical slating and tiling requirements, BS EN 12588 Code 4/5 milled lead sheet detailing, and 2026 North West England & North Wales domestic roofing cost benchmarks across 10 local planning authorities. Maintained by NW Roofs (nwroofs.co.uk), an independent regional roofing cost guide and contractor quote-matching hub operated by Hand On Web Ltd.",
+  "creators": [
+    {
+      "name": "Razm, Reza",
+      "affiliation": "Hand On Web Ltd (NW Roofs)"
+    }
+  ],
+  "keywords": [
+    "UK Building Regulations",
+    "Approved Document L",
+    "BS 5534",
+    "BS EN 12588",
+    "UK roofing costs",
+    "Welsh slate",
+    "EPDM flat roofing",
+    "GRP fibreglass roofing",
+    "North West England",
+    "North Wales",
+    "construction dataset"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://nwroofs.co.uk/",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwroofs.co.uk/roof-cost-calculator/",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwroofs.co.uk/new-roofs/",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwroofs.co.uk/flat-roofing/",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwroofs.co.uk/roof-repairs/",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwroofs.co.uk/chimney-leadwork/",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Indicative UK 2026 market benchmarks compiled for budgeting and technical reference; always verify site-specific structural and conservation requirements with a physical survey or Local Authority Building Control. Maintained by NW Roofs (operated by Hand On Web Ltd)."
+}
