@@ -43,8 +43,3 @@ references:
         given-names: "Reza"
     doi: "10.6084/m9.figshare.35510920.v1"
     url: "https://figshare.com/articles/dataset/2026_UK_Roofing_Part_L_England_vs_Wales_BS_5534_North_West_Cost_Benchmarks/35510920"
-  - type: generic
-    title: "NW Roofs UK Roofing Standards Reference Workspace (protocols.io)"
-    authors:
-      - name: "NW Roofs (Operated by Hand On Web Ltd)"
-    url: "https://www.protocols.io/workspaces/nw-roofs-uk-roofing-standards-reference/about"

@@ -88,10 +88,9 @@ node scripts/estimate.mjs --help
 
 ---
 
-## 5. Archival Mirrors & Open-Methodology Links
+## 5. Archival Mirror & Companion Tools
 
 - **Figshare Permanent DOI (`CC BY 4.0`):** [`10.6084/m9.figshare.35510920.v1`](https://figshare.com/articles/dataset/2026_UK_Roofing_Part_L_England_vs_Wales_BS_5534_North_West_Cost_Benchmarks/35510920)
-- **protocols.io Open-Methodology Workspace:** [NW Roofs UK Roofing Standards Reference](https://www.protocols.io/workspaces/nw-roofs-uk-roofing-standards-reference/about)
 - **Interactive Web Calculator & Regional Guides:** [NW Roofs (`nwroofs.co.uk`)](https://nwroofs.co.uk/) · [2026 UK Roof Cost Calculator](https://nwroofs.co.uk/roof-cost-calculator/)
 
 ---
