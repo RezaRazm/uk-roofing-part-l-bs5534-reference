@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "2026.1",
+  "lastVerified": "2026-12-28",
+  "sourceReference": "https://nwroofs.co.uk/chimney-leadwork/",
+  "standards": [
+    {
+      "code": "BS 5534:2014+A2:2018",
+      "title": "Slating and tiling for pitched roofs and vertical cladding — Code of practice",
+      "keyRequirements": [
+        "Ridge, hip, and verge tiles must be mechanically fixed; sand-and-cement mortar alone is not acceptable as the sole structural fixing.",
+        "Roofing battens must be strength-graded and preservative-treated to BS 5534 specification.",
+        "Tile clips and slate nails must satisfy site-specific wind-uplift calculations, particularly in coastal and upland exposure zones.",
+        "Underlay/membrane selection must match rafter batten gauge and wind-zone ballooning resistance."
+      ]
+    },
+    {
+      "code": "BS EN 12588",
+      "title": "Lead and lead alloys — Rolled lead sheet for building purposes",
+      "keyRequirements": [
+        "Code 4 milled lead (1.80 mm) minimum for stepped cover flashings, aprons, and soakers.",
+        "Code 5 milled lead (2.24 mm) for chimney back gutters, roof valleys, and flat dormer weatherings.",
+        "Maximum individual bay length 1.5 metres with expansion laps to prevent thermal fatigue splitting.",
+        "Apply patination oil immediately after dressing to prevent white carbonate staining on slate or brickwork."
+      ]
+    },
+    {
+      "code": "Building Regulations Part A",
+      "title": "Structure — Roof covering weight changes",
+      "keyRequirements": [
+        "Replacing lightweight natural Welsh slate with significantly heavier interlocking concrete tiles requires checking existing timber rafters and purlins for structural load capacity."
+      ]
+    }
+  ]
+}

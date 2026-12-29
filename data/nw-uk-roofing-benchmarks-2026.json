@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2026.1",
+  "currency": "GBP",
+  "vatIncluded": false,
+  "ukStandardVatPercent": 20,
+  "lastVerified": "2026-12-28",
+  "interactiveCalculatorUrl": "https://nwroofs.co.uk/roof-cost-calculator/",
+  "pitchedReRoofFullJob": [
+    { "property": "terrace", "areaM2": [40, 55], "material": "concrete_tile", "gbpRange": [4500, 7500] },
+    { "property": "terrace", "areaM2": [40, 55], "material": "imported_slate", "gbpRange": [7000, 11500] },
+    { "property": "terrace", "areaM2": [40, 55], "material": "welsh_slate", "gbpRange": [8500, 14000] },
+    { "property": "semi", "areaM2": [60, 80], "material": "concrete_tile", "gbpRange": [7500, 13500] },
+    { "property": "semi", "areaM2": [60, 80], "material": "imported_slate", "gbpRange": [10000, 17500] },
+    { "property": "semi", "areaM2": [60, 80], "material": "welsh_slate", "gbpRange": [14000, 24000] },
+    { "property": "detached", "areaM2": [90, 120], "material": "concrete_tile", "gbpRange": [10500, 18000] },
+    { "property": "detached", "areaM2": [90, 120], "material": "imported_slate", "gbpRange": [14500, 23000] },
+    { "property": "detached", "areaM2": [90, 120], "material": "welsh_slate", "gbpRange": [19000, 30000] }
+  ],
+  "flatRoofPerM2": {
+    "torch_on_sbs_felt": { "gbpPerM2": [55, 85], "typicalLifespanYears": [15, 20] },
+    "epdm_rubber": { "gbpPerM2": [80, 110], "typicalLifespanYears": [25, 50] },
+    "grp_fibreglass": { "gbpPerM2": [95, 130], "typicalLifespanYears": [30, 40] },
+    "osb3_deck_replacement_extra": { "gbpPerM2": [25, 40] },
+    "warm_roof_pir_insulation_extra": { "gbpPerM2": [35, 55] }
+  },
+  "repairsChimneyScaffold": {
+    "slipped_tiles_or_slates_1_to_10": [150, 400],
+    "ridge_repointing_or_rebedding": [200, 900],
+    "mechanical_dry_ridge_upgrade": [450, 1100],
+    "valley_gutter_lining_repair": [350, 1200],
+    "chimney_repointing_and_flaunching_excl_scaffold": [300, 800],
+    "code_4_5_lead_chimney_flashing_excl_scaffold": [400, 800],
+    "eaves_or_chimney_scaffold": [350, 1200],
+    "full_wrap_reroof_scaffold": [900, 3000]
+  },
+  "northWestAuthorities": [
+    { "area": "Chester", "postcodes": "CH1-CH4", "jurisdiction": "England", "council": "Cheshire West and Chester Council" },
+    { "area": "Wrexham", "postcodes": "LL11-LL14", "jurisdiction": "Wales", "council": "Wrexham County Borough Council" },
+    { "area": "Wirral", "postcodes": "CH41-CH63", "jurisdiction": "England", "council": "Wirral Council" },
+    { "area": "Cheshire", "postcodes": "CH1-CH4, CW1-CW12, WA16, SK9-SK11", "jurisdiction": "England", "council": "Cheshire West and Chester / Cheshire East" },
+    { "area": "Warrington", "postcodes": "WA1-WA5, WA13", "jurisdiction": "England", "council": "Warrington Borough Council" },
+    { "area": "Crewe", "postcodes": "CW1-CW2", "jurisdiction": "England", "council": "Cheshire East Council" },
+    { "area": "Northwich", "postcodes": "CW8-CW9", "jurisdiction": "England", "council": "Cheshire West and Chester Council" },
+    { "area": "Ellesmere Port", "postcodes": "CH65-CH66", "jurisdiction": "England", "council": "Cheshire West and Chester Council" },
+    { "area": "Flintshire", "postcodes": "CH5-CH8", "jurisdiction": "Wales", "council": "Flintshire County Council" },
+    { "area": "Tarporley", "postcodes": "CW6", "jurisdiction": "England", "council": "Cheshire West and Chester Council" }
+  ]
+}

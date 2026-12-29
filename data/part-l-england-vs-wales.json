@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "2026.1",
+  "lastVerified": "2026-12-28",
+  "sourceReference": "https://nwroofs.co.uk/new-roofs/",
+  "thermalElementRenovationTrigger": {
+    "individualElementThresholdPercent": 50,
+    "wholeEnvelopeThresholdPercent": 25,
+    "summary": "Renovating more than 50% of a roof slope or flat roof covering, or more than 25% of the whole external building envelope, triggers Building Regulations Part L thermal upgrades."
+  },
+  "jurisdictions": {
+    "england": {
+      "document": "Building Regulations Approved Document L, Volume 1: Dwellings (England)",
+      "renovatedExistingRoofUValueWm2K": 0.16,
+      "newReplacementElementUValueWm2K": 0.15,
+      "selfCertificationScheme": "NFRC CompetentRoofer (Competent Person Scheme)",
+      "condensationStandard": "BS 5250",
+      "exampleNorthWestAuthorities": [
+        "Cheshire West and Chester Council",
+        "Cheshire East Council",
+        "Wirral Council",
+        "Warrington Borough Council"
+      ]
+    },
+    "wales": {
+      "document": "Welsh Building Regulations Approved Document L, Volume 1: Dwellings (Wales)",
+      "renovatedExistingRoofUValueWm2K": 0.16,
+      "newReplacementElementUValueWm2K": 0.13,
+      "selfCertificationScheme": "NFRC CompetentRoofer (Competent Person Scheme)",
+      "condensationStandard": "BS 5250",
+      "exampleNorthWalesAuthorities": [
+        "Wrexham County Borough Council",
+        "Flintshire County Council"
+      ]
+    }
+  }
+}
