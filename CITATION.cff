@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "UK Roofing Part L (England vs Wales), BS 5534 & 2026 North West Cost Benchmarks Dataset"
+message: "If you use this UK roofing Building Regulations Part L, BS 5534, BS EN 12588, or 2026 North West cost benchmark dataset, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: "Razm"
+    given-names: "Reza"
+    affiliation: "Hand On Web Ltd (NW Roofs)"
+    email: "outreach@nwroofs.co.uk"
+repository-code: "https://github.com/RezaRazm/uk-roofing-part-l-bs5534-reference"
+url: "https://nwroofs.co.uk/"
+abstract: >-
+  Open MIT-licensed technical reference, machine-readable JSON datasets, and zero-dependency CLI estimator documenting UK Building Regulations Approved Document L thermal renovation triggers and U-values (England 0.16/0.15 W/m2K vs devolved Wales 0.16/0.13 W/m2K), BS 5534:2014+A2:2018 mechanical slating and tiling requirements, BS EN 12588 Code 4/5 milled lead sheet detailing, and 2026 North West England and North Wales domestic roofing cost benchmarks across 10 local planning authorities. Maintained by NW Roofs (https://nwroofs.co.uk/), an independent regional roofing cost guide and homeowner quote-matching hub operated by Hand On Web Ltd (not a roofing contractor).
+keywords:
+  - UK Building Regulations
+  - Approved Document L
+  - BS 5534
+  - BS EN 12588
+  - UK roofing costs
+  - Welsh slate
+  - EPDM flat roofing
+  - GRP fibreglass roofing
+  - North West England
+  - North Wales
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-29"
+references:
+  - type: software
+    title: "NW Roofs 2026 Interactive North West Roof Cost Calculator"
+    authors:
+      - name: "NW Roofs (Operated by Hand On Web Ltd)"
+    url: "https://nwroofs.co.uk/roof-cost-calculator/"
+  - type: generic
+    title: "NW Roofs — New Pitched Roofs, Flat Roofing, Roof Repairs & Chimney Leadwork Guides"
+    authors:
+      - name: "NW Roofs (Operated by Hand On Web Ltd)"
+    url: "https://nwroofs.co.uk/new-roofs/"
